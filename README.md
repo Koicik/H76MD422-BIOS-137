@@ -1,5 +1,7 @@
 # 华南金牌 H76MD422（B760M-D4 V2.0）BIOS 微码 0x137 版
 
+**中文** ｜ [English](README.en.md)　·　整包下载：[Releases](../../releases)　·　已实机验证的 [0x133 版](https://github.com/Koicik/H76MD422-BIOS)
+
 把这块主板的 CPU 微码从 **0x104 / 0x12F** 换成 Intel 目前最新的 **0x137**，附带 UEFI 刷写 U 盘套件和回滚镜像。
 
 > ⚠️ **这个包没有实机刷写过。**
